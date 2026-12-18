@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طِرَاز | كوشات الخطوبة والأعراس والحفلات — صلاح الدين</title>
+  <meta name="description" content="طِرَاز — إيجار كوشات الخطوبة والأعراس والحفلات في محافظة صلاح الدين بالعراق. تصميم مخصص، توصيل وتركيب.">
+
+  <!-- Google Fonts: Arabic Calligraphy & Text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; direction: rtl; }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: #ffffff;
+      color: #1c1c1c;
+      line-height: 1.7;
+      direction: rtl;
+      text-align: right;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    img { max-width: 100%; display: block; }
+
+    :root {
+      --white: #ffffff;
+      --cream: #faf9f6;
+      --gold: #b08d57;
+      --gold-soft: #f4ede0;
+      --ink: #1c1c1c;
+      --gray: #6d6d6d;
+      --border: #e9e2d6;
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      position: fixed;
+      top: 0; right: 0; left: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 13px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 1.8rem;
+      color: var(--ink);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 600;
+      font-size: 0.86rem;
+      color: var(--gray);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    .btn-wa {
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      font-family: 'Cairo', sans-serif;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-wa:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ===== Hero ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 20px 70px;
+      background: var(--white);
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 16%;
+      right: 50%;
+      transform: translateX(50%);
+      width: 560px;
+      height: 560px;
+      border: 1px solid var(--gold-soft);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-content { max-width: 720px; position: relative; z-index: 2; }
+
+    .hero-brand {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: clamp(3.2rem, 10vw, 6rem);
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .hero-line {
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin: 18px auto 22px;
+      opacity: 0.7;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      font-family: 'Cairo', sans-serif;
+      margin-bottom: 14px;
+    }
+
+    h1.hero-title {
+      font-family: 'Amiri', serif;
+      font-size: clamp(1.5rem, 3.6vw, 2.1rem);
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: var(--gray);
+      margin-bottom: 34px;
+      line-height: 1.9;
+      max-width: 560px;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+      cursor: pointer;
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-gold:hover { filter: brightness(0.94); transform: translateY(-1px); }
+    .btn-outline { background: #fff; color: var(--ink); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ===== Local image placeholder ===== */
+    .ph {
+      display: none;
+      position: absolute;
+      inset: 0;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 6px;
+      text-align: center;
+      background: var(--cream);
+      color: var(--gold);
+      font-family: 'Amiri', serif;
+      padding: 14px;
+      z-index: 2;
+    }
+    .ph strong { font-size: 1.25rem; font-weight: 700; line-height: 1.5; }
+    .ph small {
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.7rem;
+      color: var(--gray);
+      direction: ltr;
+    }
+    img.missing { display: none !important; }
+    .no-img > .ph { display: flex; }
+    .no-img.occ-img::after { display: none; }
+
+    /* ===== Section base ===== */
+    section { padding: 82px 20px; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+    .sec-head { text-align: center; margin-bottom: 54px; }
+    .sec-kline {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+      display: inline-block;
+      font-family: 'Cairo', sans-serif;
+    }
+    h2.sec-title {
+      font-family: 'Amiri', serif;
+      font-size: clamp(1.7rem, 3.8vw, 2.3rem);
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+    .sec-desc {
+      color: var(--gray);
+      font-size: 0.97rem;
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.9;
+    }
+
+    /* ===== Features (لماذا طراز) ===== */
+    .features { background: var(--cream); }
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+    }
+    .feat-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+    .feat-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 14px 40px rgba(0,0,0,0.05);
+    }
+    .feat-card h3 {
+      font-family: 'Amiri', serif;
+      font-size: 1.25rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    .feat-card p {
+      color: var(--gray);
+      font-size: 0.88rem;
+      line-height: 1.8;
+    }
+
+    /* ===== Occasions ===== */
+    .occ-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+    .occ-card {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      cursor: pointer;
+      background: #fff;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      position: relative;
+    }
+    .occ-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-5px);
+      box-shadow: 0 16px 44px rgba(0,0,0,0.07);
+    }
+    .occ-img {
+      height: 210px;
+      overflow: hidden;
+      position: relative;
+    }
+    .occ-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .occ-card:hover .occ-img img { transform: scale(1.06); }
+    .occ-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.35), transparent 55%);
+    }
+    .occ-body { padding: 20px 22px 24px; }
+    .occ-body h3 {
+      font-family: 'Amiri', serif;
+      font-size: 1.4rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .occ-body p {
+      color: var(--gray);
+      font-size: 0.87rem;
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+    .occ-more {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.82rem;
+      font-family: 'Cairo', sans-serif;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .occ-more::after {
+      content: '';
+      width: 14px;
+      height: 1px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    /* ===== Gallery ===== */
+    .gallery { background: var(--cream); }
+    .gal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .gal-item {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      aspect-ratio: 4/5;
+      position: relative;
+      background: #fff;
+    }
+    .gal-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .gal-item:hover img { transform: scale(1.05); }
+    .gal-cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 18px 16px;
+      background: linear-gradient(to top, rgba(0,0,0,0.65), transparent);
+      color: #fff;
+      font-family: 'Amiri', serif;
+      font-size: 1.05rem;
+      text-align: right;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .gal-item:hover .gal-cap { opacity: 1; }
+    .gal-note {
+      text-align: center;
+      color: var(--gray);
+      font-size: 0.82rem;
+      margin-top: 22px;
+    }
+
+    /* ===== Packages ===== */
+    .pkg-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .pkg-card {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 34px 26px;
+      text-align: center;
+      background: #fff;
+      cursor: pointer;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+    .pkg-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    }
+    .pkg-mark {
+      width: 34px;
+      height: 1px;
+      background: var(--gold);
+      margin: 0 auto 20px;
+      opacity: 0.7;
+    }
+    .pkg-card h3 {
+      font-family: 'Amiri', serif;
+      font-size: 1.45rem;
+      margin-bottom: 12px;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .pkg-card p {
+      color: var(--gray);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      line-height: 1.8;
+      min-height: 72px;
+    }
+    .pkg-sale {
+      display: inline-block;
+      border: 1px solid var(--gold-soft);
+      background: var(--cream);
+      color: var(--gold);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      font-family: 'Cairo', sans-serif;
+    }
+    .pkg-price {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 22px;
+      font-weight: 700;
+    }
+    .pkg-price span {
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.78rem;
+      color: var(--gray);
+      font-weight: 400;
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* ===== Contact ===== */
+    .contact-form-wrap { max-width: 720px; margin: 0 auto 66px; }
+    .info-bottom { border-top: 1px solid var(--border); padding-top: 46px; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px 28px;
+      margin-top: 14px;
+    }
+    .info-grid .info-item { margin-bottom: 0; }
+    .info-box h3 {
+      font-family: 'Amiri', serif;
+      font-size: 1.7rem;
+      margin-bottom: 16px;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .info-box > p { color: var(--gray); margin-bottom: 26px; font-size: 0.95rem; line-height: 1.9; }
+    .info-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+    }
+    .info-item .ico {
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--gold);
+      background: #fff;
+    }
+    .info-item .ico svg { width: 15px; height: 15px; }
+    .info-item div { font-size: 0.93rem; color: var(--ink); }
+    .info-item div strong { font-family: 'Cairo', sans-serif; font-weight: 700; }
+    .info-item div span { color: var(--gray); display: block; margin-top: 2px; font-size: 0.84rem; }
+
+    .form-box {
+      background: #fff;
+      padding: 34px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 35px rgba(0,0,0,0.05);
+    }
+    .form-box h3 {
+      font-family: 'Amiri', serif;
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      color: var(--ink);
+      text-align: right;
+      line-height: 1.5;
+    }
+    .form-group { margin-bottom: 18px; text-align: right; }
+    .form-group label {
+      display: block;
+      margin-bottom: 7px;
+      font-weight: 600;
+      font-size: 0.86rem;
+      color: var(--ink);
+      font-family: 'Cairo', sans-serif;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 15px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.9rem;
+      background: #fafaf8;
+      direction: rtl;
+      transition: border 0.2s, background 0.2s;
+      color: var(--ink);
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #fff;
+    }
+    .form-group textarea { min-height: 90px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    /* ===== Footer ===== */
+    footer {
+      background: var(--cream);
+      border-top: 1px solid var(--border);
+      padding: 44px 20px 28px;
+      text-align: center;
+      color: var(--gray);
+    }
+    .foot-logo {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .foot-tag { font-size: 0.88rem; color: #9a9a9a; margin-bottom: 8px; }
+    .foot-copy { font-size: 0.82rem; margin-top: 14px; color: #a5a5a5; font-family: 'Cairo', sans-serif; }
+
+    /* ===== Modal ===== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 16, 10, 0.55);
+      backdrop-filter: blur(4px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s, visibility 0.25s;
+    }
+    .modal-overlay.open { opacity: 1; visibility: visible; }
+    .modal-box {
+      background: #fff;
+      border-radius: 20px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      transform: translateY(12px);
+      transition: transform 0.3s;
+      border: 1px solid var(--border);
+    }
+    .modal-overlay.open .modal-box { transform: translateY(0); }
+    .modal-media {
+      position: relative;
+      min-height: 260px;
+      background: var(--cream);
+      border-radius: 20px 20px 0 0;
+      overflow: hidden;
+    }
+    .modal-img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255,255,255,0.92);
+      color: var(--ink);
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+      transition: background 0.2s;
+      font-family: 'Cairo', sans-serif;
+    }
+    .modal-close:hover { background: var(--gold); color: #fff; }
+    .modal-body { padding: 26px 28px 30px; }
+    .modal-body h3 {
+      font-family: 'Amiri', serif;
+      font-size: 1.7rem;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+    .modal-body p {
+      color: var(--gray);
+      font-size: 0.94rem;
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+    .modal-list { margin-bottom: 22px; }
+    .modal-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink);
+      font-size: 0.9rem;
+      margin-bottom: 9px;
+    }
+    .modal-list li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+    .modal-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 900px) {
+      .form-row { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .nav-wrap { flex-direction: column; gap: 10px; }
+      .hero::before { width: 360px; height: 360px; }
+      .pkg-card p { min-height: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-wrap">
+      <a href="#" class="logo">طِرَاز</a>
+      <div class="nav-links">
+        <a href="#home">الرئيسية</a>
+        <a href="#features">لماذا طراز</a>
+        <a href="#occasions">مناسباتنا</a>
+        <a href="#gallery">أعمالنا</a>
+        <a href="#packages">الباقات</a>
+        <a href="#contact">تواصل وحجز</a>
+      </div>
+      <a href="https://wa.me/9647800000000" class="btn-wa" target="_blank">احجز عبر واتساب</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-brand">طِرَاز</div>
+      <div class="hero-line"></div>
+      <div class="hero-tag">كوشات الخطوبة والأعراس والحفلات — صلاح الدين</div>
+      <h1 class="hero-title">كوشات فخمة لكل مناسباتكم</h1>
+      <p class="hero-desc">إيجار كوشات الخطوبة والأعراس والحفلات في محافظة صلاح الدين بالعراق. تصميم أنيق، تنفيذ متقن، وتفاصيل تليق بلحظتكم.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold">احجز الآن</a>
+        <a href="#gallery" class="btn btn-outline">شاهد أعمالنا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features / لماذا طراز ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kline">مزايا طِرَاز</div>
+        <h2 class="sec-title">لماذا تختارون طِرَاز؟</h2>
+        <p class="sec-desc">نهتم بأدق التفاصيل لنقدم لكم تجربة متكاملة من الفكرة حتى اكتمال المناسبة.</p>
+      </div>
+
+      <div class="feat-grid">
+        <div class="feat-card">
+          <h3>تصميم مخصص</h3>
+          <p>كل كوشة تُصمم حسب ذوقكم ومساحة مكانكم، من الألوان حتى أصغر التفاصيل.</p>
+        </div>
+        <div class="feat-card">
+          <h3>خدمة إيجار مرنة</h3>
+          <p>باقات إيجار تناسب مختلف المناسبات والمساحات والميزانيات، مع إمكانية التعديل حسب طلبكم.</p>
+        </div>
+        <div class="feat-card">
+          <h3>جودة عالية</h3>
+          <p>خامات مختارة وأعمال دقيقة في كل التفاصيل، لأن التفاصيل الصغيرة هي التي تصنع الفرق.</p>
+        </div>
+        <div class="feat-card">
+          <h3>توصيل وتركيب</h3>
+          <p>فريق متخصص يوصل الكوشة ويركبها في موقع المناسبة داخل صلاح الدين والمناطق القريبة.</p>
+        </div>
+        <div class="feat-card">
+          <h3>التزام بالمواعيد</h3>
+          <p>نجهز الكوشة ونركبها قبل موعد المناسبة بوقت كافٍ حتى تكون كل شيء جاهزاً ومريحاً.</p>
+        </div>
+        <div class="feat-card">
+          <h3>متابعة واهتمام</h3>
+          <p>نرافقكم من أول استشارة وحتى انتهاء المناسبة، ونستمع لملاحظاتكم بكل اهتمام.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Occasions / مناسباتنا ===== -->
+  <section id="occasions">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kline">خدماتنا</div>
+        <h2 class="sec-title">مناسباتنا</h2>
+        <p class="sec-desc">اضغط على أي مناسبة لتشاهد كيف يبدو التصميم وما يشمله من تفاصيل.</p>
+      </div>
+
+      <div class="occ-grid">
+        <div class="occ-card" data-key="engagement">
+          <div class="occ-img">
+            <img src="images/engagement.jpg" alt="كوشة خطوبة" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+            <span class="ph"><strong>ضع صورتك هنا</strong><small>images/engagement.jpg</small></span>
+          </div>
+          <div class="occ-body">
+            <h3>كوشة خطوبة</h3>
+            <p>خلفية أنيقة ومقعدان مميزان لمنطقة التصوير، بتفاصيل ناعمة تليق بلحظة الخطوبة.</p>
+            <span class="occ-more">اعرف كيف تبدو</span>
+          </div>
+        </div>
+
+        <div class="occ-card" data-key="wedding">
+          <div class="occ-img">
+            <img src="images/wedding.jpg" alt="كوشة زفاف" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+            <span class="ph"><strong>ضع صورتك هنا</strong><small>images/wedding.jpg</small></span>
+          </div>
+          <div class="occ-body">
+            <h3>كوشة زفاف</h3>
+            <p>تصميم أكبر وأكثر فخامة للعروس والعريس، مع تفاصيل استثنائية تليق بأجمل ليلة.</p>
+            <span class="occ-more">اعرف كيف تبدو</span>
+          </div>
+        </div>
+
+        <div class="occ-card" data-key="party">
+          <div class="occ-img">
+            <img src="images/party.jpg" alt="حفلات ومناسبات" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+            <span class="ph"><strong>ضع صورتك هنا</strong><small>images/party.jpg</small></span>
+          </div>
+          <div class="occ-body">
+            <h3>حفلات ومناسبات</h3>
+            <p>أعياد ميلاد، تخرج، مناسبات عائلية، وغيرها من المناسبات السعيدة بتصميم يناسبها.</p>
+            <span class="occ-more">اعرف كيف تبدو</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery / أعمالنا الجاهزة ===== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kline">معرض الأعمال</div>
+        <h2 class="sec-title">أعمالنا الجاهزة</h2>
+        <p class="sec-desc">صور من بعض التصاميم التي أنجزناها. اضغط على أي صورة لمشاهدتها بشكل أكبر.</p>
+      </div>
+
+      <div class="gal-grid">
+        <!-- ضع صور أعمالك في مجلد images بنفس الأسماء التالية -->
+        <div class="gal-item" data-key="g1">
+          <img src="images/gallery-1.jpg" alt="كوشة خطوبة" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+          <span class="ph"><strong>ضع صورتك هنا</strong><small>images/gallery-1.jpg</small></span>
+          <div class="gal-cap">كوشة خطوبة</div>
+        </div>
+        <div class="gal-item" data-key="g2">
+          <img src="images/gallery-2.jpg" alt="ديكور مناسبة" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+          <span class="ph"><strong>ضع صورتك هنا</strong><small>images/gallery-2.jpg</small></span>
+          <div class="gal-cap">ديكور مناسبة</div>
+        </div>
+        <div class="gal-item" data-key="g3">
+          <img src="images/gallery-3.jpg" alt="كوشة زفاف" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+          <span class="ph"><strong>ضع صورتك هنا</strong><small>images/gallery-3.jpg</small></span>
+          <div class="gal-cap">كوشة زفاف</div>
+        </div>
+        <div class="gal-item" data-key="g4">
+          <img src="images/gallery-4.jpg" alt="خلفية تصوير" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+          <span class="ph"><strong>ضع صورتك هنا</strong><small>images/gallery-4.jpg</small></span>
+          <div class="gal-cap">خلفية تصوير</div>
+        </div>
+        <div class="gal-item" data-key="g5">
+          <img src="images/gallery-5.jpg" alt="حفل ومناسبة" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+          <span class="ph"><strong>ضع صورتك هنا</strong><small>images/gallery-5.jpg</small></span>
+          <div class="gal-cap">تنسيق حفل</div>
+        </div>
+      </div>
+
+      <p class="gal-note">ضع صور أعمالك في مجلد <span dir="ltr">images</span> بنفس الأسماء الموجودة في المربعات، وإن لم توجد الصورة يظهر مكانها «ضع صورتك هنا».</p>
+    </div>
+  </section>
+
+  <!-- ===== Packages / الباقات ===== -->
+  <section id="packages">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kline">الباقات</div>
+        <h2 class="sec-title">باقات الإيجار</h2>
+        <p class="sec-desc">جميع الباقات متوفرة للإيجار فقط. اضغط على أي باقة لمعرفة ما تشمله بالتفاصيل والصور. تشمل التركيب والفك والنقل داخل محافظة صلاح الدين.</p>
+      </div>
+
+      <div class="pkg-grid">
+        <div class="pkg-card" data-key="basic">
+          <div class="pkg-mark"></div>
+          <h3>الباقة الأساسية</h3>
+          <p>تصميم بسيط وأنيق للمناسبات الصغيرة والمنازل، مع خلفية متناسقة وتفاصيل خفيفة.</p>
+          <div class="pkg-sale">إيجار</div>
+          <div class="pkg-price">اتصل بنا <span>للاستفسار عن السعر</span></div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">احجز هذه الباقة</a>
+        </div>
+        <div class="pkg-card" data-key="royal">
+          <div class="pkg-mark"></div>
+          <h3>الباقة الملكية</h3>
+          <p>تصميم فاخر للخطوبات والأعراس الكبرى، مع زهور وتفاصيل مميزة وإضاءة أنيقة.</p>
+          <div class="pkg-sale">إيجار</div>
+          <div class="pkg-price">اتصل بنا <span>للاستفسار عن السعر</span></div>
+          <a href="#contact" class="btn btn-gold" style="width:100%;">احجز الباقة الملكية</a>
+        </div>
+        <div class="pkg-card" data-key="custom">
+          <div class="pkg-mark"></div>
+          <h3>تصميم مخصص</h3>
+          <p>نصمم من الصفر حسب رؤيتكم: الألوان، المقاسات، الديكورات الإضافية، والمساحة المتاحة.</p>
+          <div class="pkg-sale">إيجار</div>
+          <div class="pkg-price">سعر حسب <span>المواصفات المطلوبة</span></div>
+          <a href="#contact" class="btn btn-outline" style="width:100%;">اطلب تصميمًا مخصصًا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" style="background: var(--cream);">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kline">تواصل معنا</div>
+        <h2 class="sec-title">احجز مناسبتك في صلاح الدين</h2>
+        <p class="sec-desc">للاستفسار أو الحجز أو طلب السعر، راسلنا عبر الواتساب أو املأ النموذج أدناه.</p>
+      </div>
+
+      <div class="contact-form-wrap">
+        <div class="form-box">
+          <h3>اطلب مناسبتك الآن</h3>
+          <form id="bookingForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>اسمك الكامل</label>
+                <input type="text" placeholder="الاسم الكامل" required>
+              </div>
+              <div class="form-group">
+                <label>رقم الهاتف</label>
+                <input type="tel" placeholder="+964 7xx xxx xxx" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>نوع المناسبة</label>
+              <select required>
+                <option value="">اختر المناسبة</option>
+                <option value="خطوبة">خطوبة</option>
+                <option value="زفاف">زفاف</option>
+                <option value="حفلة">حفلة / مناسبة</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>الباقة المفضلة</label>
+              <select>
+                <option value="">اختر الباقة (اختياري)</option>
+                <option value="الأساسية">الباقة الأساسية</option>
+                <option value="الملكية">الباقة الملكية</option>
+                <option value="مخصص">تصميم مخصص</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>تاريخ المناسبة</label>
+              <input type="date">
+            </div>
+            <div class="form-group">
+              <label>ملاحظات إضافية أو عنوان القاعة</label>
+              <textarea placeholder="مثال: قاعة المنصور في تكريت، أو منزلي في الشرقاط..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width:100%;">إرسال طلب الحجز</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="info-box info-bottom">
+        <h3>معلومات التواصل</h3>
+        <p>نعمل في جميع مناطق محافظة صلاح الدين بالعراق. يمكنكم طلب التوصيل والتركيب إلى موقع مناسبتكم.</p>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <div><strong>الموقع</strong><span>محافظة صلاح الدين – قضاء العلم – أمام سوق الحارث</span></div>
+          </div>
+
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2z"/></svg>
+            </span>
+            <div><strong>الهاتف</strong><span dir="ltr">+964 780 000 0000</span></div>
+          </div>
+
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2A8.5 8.5 0 1 1 20.5 11.5z"/></svg>
+            </span>
+            <div><strong>الواتساب</strong><span>مراسلة سريعة للحجز والاستفسار</span></div>
+          </div>
+
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg>
+            </span>
+            <div><strong>البريد الإلكتروني</strong><span dir="ltr">taraz.iraq@example.com</span></div>
+          </div>
+
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            </span>
+            <div><strong>مواعيد العمل</strong><span>يومياً من 9 صباحاً حتى 9 مساءً</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="foot-logo">طِرَاز</div>
+      <p class="foot-tag">إيجار كوشات الخطوبة والأعراس والحفلات — محافظة صلاح الدين، العراق.</p>
+      <div class="foot-copy">© 2026 طِرَاز — جميع الحقوق محفوظة</div>
+    </div>
+  </footer>
+
+  <!-- ===== Modal ===== -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+      <div class="modal-media" id="modalMedia">
+        <img class="modal-img" id="modalImg" src="" alt="" onerror="this.classList.add('missing'); this.parentElement.classList.add('no-img');">
+        <span class="ph"><strong>ضع صورتك هنا</strong><small id="modalPhPath"></small></span>
+      </div>
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <ul class="modal-list" id="modalList"></ul>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-gold" id="modalCta" style="flex:1;">احجز الآن</a>
+          <a href="https://wa.me/9647800000000" class="btn btn-outline" target="_blank" style="flex:1;">استفسر عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ===== Scroll links =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const id = this.getAttribute('href');
+        if (id.length <= 1) return;
+        e.preventDefault();
+        const target = document.querySelector(id);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        closeModal();
+      });
+    });
+
+    // ===== Details data (تركت الصور والعناوين جاهزة للتبديل) =====
+    const details = {
+      engagement: {
+        img: 'images/engagement.jpg',
+        title: 'كوشة خطوبة',
+        desc: 'كوشة الخطوبة هي مساحة الجلوس المزخرفة أو الخلفية الرئيسية حيث يجلس المخطوبان أثناء حفل الخطوبة، وتكون محط أنظار الحضور وأجمل مكان للتصوير. نصممها بحجم يناسب المنزل أو المجلس أو القاعة الصغيرة.',
+        list: [
+          'مقعدان متناسقان أو أريكة صغيرة',
+          'خلفية أنيقة (أقواس، ألواح، ستائر)',
+          'زهور طبيعية أو صناعية ولمسات إضاءة',
+          'تنسيق كامل لمنطقة التصوير',
+          'متوفرة للإيجار'
+        ]
+      },
+      wedding: {
+        img: 'images/wedding.jpg',
+        title: 'كوشة زفاف',
+        desc: 'كوشة الزفاف أكبر وأكثر فخامة، وتُصمم للعروس والعريس في القاعة أو المنزل. نهتم بالتفاصيل الكبيرة والصغيرة لتكون ليلة العمر كما تحبونها.',
+        list: [
+          'خلفية واسعة بتفاصيل فخمة',
+          'إضاءة أنيقة وزهور وتنسيقات خاصة',
+          'مقاعد مريحة للعروس والعريس',
+          'إمكانية إضافة تفاصيل مخصصة',
+          'توصيل وتركيب وفك في صلاح الدين'
+        ]
+      },
+      party: {
+        img: 'images/party.jpg',
+        title: 'حفلات ومناسبات',
+        desc: 'ننسق أعياد الميلاد وحفلات التخرج والمناسبات العائلية بأسلوب أنيق يناسب ذوقكم، مع خلفيات وتفاصيل تضيف جواً مميزاً للحفل.',
+        list: [
+          'خلفية مناسبة بتصميم مرن',
+          'تنسيق بالونات وزهور وإضاءة',
+          'أفكار مخصصة لكل مناسبة',
+          'إيجار حسب الطلب'
+        ]
+      },
+      basic: {
+        img: 'images/basic.jpg',
+        title: 'الباقة الأساسية',
+        desc: 'باقة مناسبة للمناسبات الصغيرة والمنزلية. تصميم بسيط وأنيق يركز على الخلفية المتناسقة والتفاصيل الخفيفة، مع خدمة تركيب وفك كاملة.',
+        list: [
+          'خلفية كوشة متناسقة',
+          'مقعدان أو أريكة صغيرة',
+          'تنسيق خفيف بالزهور والإضاءة',
+          'تركيب وفك ونقل داخل صلاح الدين',
+          'متوفرة للإيجار'
+        ]
+      },
+      royal: {
+        img: 'images/royal.jpg',
+        title: 'الباقة الملكية',
+        desc: 'باقة فاخرة للخطوبات والأعراس الكبرى. تصميم أوسع وأكثر تفصيلاً مع زهور وتنسيقات مميزة وإضاءة أنيقة تليق بأهم المناسبات.',
+        list: [
+          'خلفية واسعة بتفاصيل فخمة',
+          'زهور وتنسيقات كاملة',
+          'إضاءة أنيقة',
+          'مقاعد مميزة للعروسين أو المخطوبين',
+          'تركيب وفك ونقل داخل صلاح الدين',
+          'إمكانية إضافة لمسات مخصصة'
+        ]
+      },
+      custom: {
+        img: 'images/custom.jpg',
+        title: 'تصميم مخصص',
+        desc: 'نصمم الكوشة من الصفر حسب رؤيتكم الخاصة: الألوان، المقاسات، الديكورات الإضافية، والمساحة المتاحة. السعر يحدد حسب المواصفات المطلوبة.',
+        list: [
+          'تصميم من الصفر حسب رغبتكم',
+          'اختيار الألوان والمقاسات',
+          'إضافات خاصة (زهور، إضاءة، مرايا...)',
+          'يتناسب مع مساحة المكان',
+          'تركيب وفك ونقل',
+          'السعر حسب المواصفات'
+        ]
+      },
+      g1: {
+        img: 'images/gallery-1.jpg',
+        title: 'كوشة خطوبة',
+        desc: 'نموذج من أعمالنا في تجهيز كوشة خطوبة أنيقة.',
+        list: ['تصميم مخصص', 'تركيب كامل']
+      },
+      g2: {
+        img: 'images/gallery-2.jpg',
+        title: 'ديكور مناسبة',
+        desc: 'نموذج من أعمالنا في تنسيق ديكور المناسبات.',
+        list: ['تنسيق متكامل', 'تفاصيل أنيقة']
+      },
+      g3: {
+        img: 'images/gallery-3.jpg',
+        title: 'كوشة زفاف',
+        desc: 'نموذج من أعمالنا في تجهيز كوشة زفاف.',
+        list: ['تصميم فاخر', 'تركيب كامل']
+      },
+      g4: {
+        img: 'images/gallery-4.jpg',
+        title: 'خلفية تصوير',
+        desc: 'نموذج من خلفيات التصوير التي جهزناها للمناسبات.',
+        list: ['خلفية أنيقة', 'مناسبة للتصوير']
+      },
+      g5: {
+        img: 'images/gallery-5.jpg',
+        title: 'تنسيق حفل',
+        desc: 'نموذج من أعمالنا في تنسيق الحفلات والمناسبات.',
+        list: ['تنسيق كامل', 'تفاصيل مميزة']
+      }
+    };
+
+    // ===== Modal logic =====
+    const modal = document.getElementById('modal');
+    const modalMedia = document.getElementById('modalMedia');
+    const modalImg = document.getElementById('modalImg');
+    const modalPhPath = document.getElementById('modalPhPath');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalList = document.getElementById('modalList');
+
+    function openModal(key) {
+      const d = details[key];
+      if (!d) return;
+      modalImg.classList.remove('missing');
+      modalMedia.classList.remove('no-img');
+      modalPhPath.textContent = d.img;
+      modalImg.alt = d.title;
+      modalImg.src = d.img;
+      modalTitle.textContent = d.title;
+      modalDesc.textContent = d.desc;
+      modalList.innerHTML = d.list.map(item => '<li>' + item + '</li>').join('');
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-key]').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
+        openModal(card.getAttribute('data-key'));
+      });
+    });
+
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    // ===== Booking form =====
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = this.querySelector('input[type="text"]').value;
+      const phone = this.querySelector('input[type="tel"]').value;
+      const selects = this.querySelectorAll('select');
+      const msg = 'مرحباً، أريد حجز مناسبة.\n'
+        + 'الاسم: ' + name + '\n'
+        + 'الهاتف: ' + phone + '\n'
+        + 'المناسبة: ' + selects[0].value + '\n'
+        + 'الباقة: ' + selects[1].value + '\n'
+        + 'التاريخ: ' + this.querySelector('input[type="date"]').value + '\n'
+        + 'ملاحظات: ' + this.querySelector('textarea').value;
+      window.open('https://wa.me/9647800000000?text=' + encodeURIComponent(msg), '_blank');
+      alert('سيتم فتح الواتساب لإتمام طلب الحجز.');
+    });
+  </script>
+</body>
+</html>
